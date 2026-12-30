@@ -1,2 +1,1 @@
-# telerouter
-telerouter · LLMRouterBench Performance–Cost submission. See Releases for the reproducible package.
+ LLMRouterBench Performance–Cost submission. See Releases for the reproducible package.
